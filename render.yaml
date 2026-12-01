@@ -1,0 +1,10 @@
+# Render Blueprint: one free web service running the Dash app with gunicorn.
+# The Python version comes from .python-version.
+services:
+  - type: web
+    name: nba-then-vs-now
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:server --workers 1 --threads 4 --timeout 120
+    healthCheckPath: /

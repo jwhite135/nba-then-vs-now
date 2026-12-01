@@ -1,0 +1,105 @@
+franchise_id,franchise_name,team_name,league,first_season,last_season,games,wins,losses,win_pct,playoff_appearances,championships,franchise_games,franchise_wins,franchise_losses,franchise_win_pct,franchise_playoff_appearances,franchise_championships,is_active
+ATL,Atlanta Hawks,Atlanta Hawks,NBA,1969,2027,4701.0,2327.0,2374.0,0.495,37.0,0.0,6120.0,3025.0,3094.0,0.494,50.0,1.0,True
+ATL,Atlanta Hawks,St. Louis Hawks,NBA,1956,1968,1005.0,553.0,452.0,0.55,12.0,1.0,6120.0,3025.0,3094.0,0.494,50.0,1.0,True
+ATL,Atlanta Hawks,Milwaukee Hawks,NBA,1952,1955,282.0,91.0,190.0,0.324,0.0,0.0,6120.0,3025.0,3094.0,0.494,50.0,1.0,True
+ATL,Atlanta Hawks,Tri-Cities Blackhawks,NBA,1950,1951,132.0,54.0,78.0,0.409,1.0,0.0,6120.0,3025.0,3094.0,0.494,50.0,1.0,True
+BOS,Boston Celtics,Boston Celtics,NBA/BAA,1947,2027,6297.0,3763.0,2534.0,0.598,63.0,18.0,6297.0,3763.0,2534.0,0.598,63.0,18.0,True
+NJN,Brooklyn Nets,Brooklyn Nets,NBA,2013,2027,1147.0,497.0,650.0,0.433,8.0,0.0,4795.0,2079.0,2716.0,0.434,31.0,2.0,True
+NJN,Brooklyn Nets,New Jersey Nets,NBA,1978,2012,2822.0,1186.0,1636.0,0.42,16.0,0.0,4795.0,2079.0,2716.0,0.434,31.0,2.0,True
+NJN,Brooklyn Nets,New York Nets,NBA,1977,1977,82.0,22.0,60.0,0.268,0.0,0.0,4795.0,2079.0,2716.0,0.434,31.0,2.0,True
+NJN,Brooklyn Nets,New York Nets,ABA,1969,1976,666.0,338.0,328.0,0.508,7.0,2.0,4795.0,2079.0,2716.0,0.434,31.0,2.0,True
+NJN,Brooklyn Nets,New Jersey Americans,ABA,1968,1968,78.0,36.0,42.0,0.462,0.0,0.0,4795.0,2079.0,2716.0,0.434,31.0,2.0,True
+CHA,Charlotte Hornets,Charlotte Hornets,NBA,2015,2027,975.0,406.0,569.0,0.416,1.0,0.0,2895.0,1241.0,1654.0,0.429,10.0,0.0,True
+CHA,Charlotte Hornets,Charlotte Bobcats,NBA,2005,2014,804.0,293.0,511.0,0.364,2.0,0.0,2895.0,1241.0,1654.0,0.429,10.0,0.0,True
+CHA,Charlotte Hornets,Charlotte Hornets,NBA,1989,2002,1116.0,542.0,574.0,0.486,7.0,0.0,2895.0,1241.0,1654.0,0.429,10.0,0.0,True
+CHI,Chicago Bulls,Chicago Bulls,NBA,1967,2027,4863.0,2460.0,2403.0,0.506,36.0,6.0,4863.0,2460.0,2403.0,0.506,36.0,6.0,True
+CLE,Cleveland Cavaliers,Cleveland Cavaliers,NBA,1971,2027,4536.0,2157.0,2379.0,0.476,26.0,1.0,4536.0,2157.0,2379.0,0.476,26.0,1.0,True
+DAL,Dallas Mavericks,Dallas Mavericks,NBA,1981,2027,3726.0,1874.0,1852.0,0.503,25.0,1.0,3726.0,1874.0,1852.0,0.503,25.0,1.0,True
+DEN,Denver Nuggets,Denver Nuggets,NBA,1977,2027,4050.0,2069.0,1981.0,0.511,32.0,1.0,4794.0,2482.0,2312.0,0.518,41.0,1.0,True
+DEN,Denver Nuggets,Denver Nuggets,ABA,1975,1976,168.0,125.0,43.0,0.744,2.0,0.0,4794.0,2482.0,2312.0,0.518,41.0,1.0,True
+DEN,Denver Nuggets,Denver Rockets,ABA,1968,1974,576.0,288.0,288.0,0.5,7.0,0.0,4794.0,2482.0,2312.0,0.518,41.0,1.0,True
+DET,Detroit Pistons,Detroit Pistons,NBA,1958,2027,5561.0,2630.0,2931.0,0.473,36.0,3.0,6180.0,2943.0,3237.0,0.476,44.0,3.0,True
+DET,Detroit Pistons,Fort Wayne Pistons,NBA/BAA,1949,1957,619.0,313.0,306.0,0.506,8.0,0.0,6180.0,2943.0,3237.0,0.476,44.0,3.0,True
+GSW,Golden State Warriors,Golden State Warriors,NBA,1972,2027,4454.0,2176.0,2278.0,0.489,21.0,5.0,6287.0,3064.0,3222.0,0.487,38.0,7.0,True
+GSW,Golden State Warriors,San Francisco Warriors,NBA,1963,1971,729.0,330.0,399.0,0.453,5.0,0.0,6287.0,3064.0,3222.0,0.487,38.0,7.0,True
+GSW,Golden State Warriors,Philadelphia Warriors,NBA/BAA,1947,1962,1104.0,558.0,545.0,0.506,12.0,2.0,6287.0,3064.0,3222.0,0.487,38.0,7.0,True
+HOU,Houston Rockets,Houston Rockets,NBA,1972,2027,4462.0,2369.0,2093.0,0.531,35.0,2.0,4790.0,2488.0,2302.0,0.519,36.0,2.0,True
+HOU,Houston Rockets,San Diego Rockets,NBA,1968,1971,328.0,119.0,209.0,0.363,1.0,0.0,4790.0,2488.0,2302.0,0.519,36.0,2.0,True
+IND,Indiana Pacers,Indiana Pacers,NBA,1977,2027,4052.0,2005.0,2047.0,0.495,29.0,0.0,4796.0,2432.0,2364.0,0.507,38.0,3.0,True
+IND,Indiana Pacers,Indiana Pacers,ABA,1968,1976,744.0,427.0,317.0,0.574,9.0,3.0,4796.0,2432.0,2364.0,0.507,38.0,3.0,True
+LAC,Los Angeles Clippers,Los Angeles Clippers,NBA,1985,2027,3394.0,1494.0,1900.0,0.44,16.0,0.0,4542.0,1939.0,2603.0,0.427,19.0,0.0,True
+LAC,Los Angeles Clippers,San Diego Clippers,NBA,1979,1984,492.0,186.0,306.0,0.378,0.0,0.0,4542.0,1939.0,2603.0,0.427,19.0,0.0,True
+LAC,Los Angeles Clippers,Buffalo Braves,NBA,1971,1978,656.0,259.0,397.0,0.395,3.0,0.0,4542.0,1939.0,2603.0,0.427,19.0,0.0,True
+LAL,Los Angeles Lakers,Los Angeles Lakers,NBA,1961,2027,5348.0,3211.0,2137.0,0.6,55.0,12.0,6187.0,3668.0,2519.0,0.593,66.0,17.0,True
+LAL,Los Angeles Lakers,Minneapolis Lakers,NBA/BAA,1949,1960,839.0,457.0,382.0,0.545,11.0,5.0,6187.0,3668.0,2519.0,0.593,66.0,17.0,True
+MEM,Memphis Grizzlies,Memphis Grizzlies,NBA,2002,2027,2035.0,985.0,1050.0,0.484,14.0,0.0,2495.0,1086.0,1409.0,0.435,14.0,0.0,True
+MEM,Memphis Grizzlies,Vancouver Grizzlies,NBA,1996,2001,460.0,101.0,359.0,0.22,0.0,0.0,2495.0,1086.0,1409.0,0.435,14.0,0.0,True
+MIA,Miami Heat,Miami Heat,NBA,1989,2027,3067.0,1612.0,1455.0,0.526,26.0,3.0,3067.0,1612.0,1455.0,0.526,26.0,3.0,True
+MIL,Milwaukee Bucks,Milwaukee Bucks,NBA,1969,2027,4710.0,2472.0,2238.0,0.525,37.0,2.0,4710.0,2472.0,2238.0,0.525,37.0,2.0,True
+MIN,Minnesota Timberwolves,Minnesota Timberwolves,NBA,1990,2027,2978.0,1259.0,1719.0,0.423,14.0,0.0,2978.0,1259.0,1719.0,0.423,14.0,0.0,True
+NOH,New Orleans Pelicans,New Orleans Pelicans,NBA,2014,2027,1066.0,465.0,601.0,0.436,4.0,0.0,1952.0,884.0,1068.0,0.453,9.0,0.0,True
+NOH,New Orleans Pelicans,NO/Ok. City Hornets,NBA,2006,2007,164.0,77.0,87.0,0.47,0.0,0.0,1952.0,884.0,1068.0,0.453,9.0,0.0,True
+NOH,New Orleans Pelicans,New Orleans Hornets,NBA,2003,2013,722.0,342.0,380.0,0.474,5.0,0.0,1952.0,884.0,1068.0,0.453,9.0,0.0,True
+NYK,New York Knicks,New York Knicks,NBA/BAA,1947,2027,6288.0,3090.0,3198.0,0.491,47.0,3.0,6288.0,3090.0,3198.0,0.491,47.0,3.0,True
+OKC,Oklahoma City Thunder,Oklahoma City Thunder,NBA,2009,2027,1460.0,867.0,593.0,0.594,13.0,1.0,4790.0,2612.0,2178.0,0.545,35.0,2.0,True
+OKC,Oklahoma City Thunder,Seattle SuperSonics,NBA,1968,2008,3330.0,1745.0,1585.0,0.524,22.0,1.0,4790.0,2612.0,2178.0,0.545,35.0,2.0,True
+ORL,Orlando Magic,Orlando Magic,NBA,1990,2027,2985.0,1409.0,1576.0,0.472,19.0,0.0,2985.0,1409.0,1576.0,0.472,19.0,0.0,True
+PHI,Philadelphia 76ers,Philadelphia 76ers,NBA,1964,2027,5113.0,2610.0,2503.0,0.51,41.0,2.0,6126.0,3186.0,2940.0,0.52,55.0,3.0,True
+PHI,Philadelphia 76ers,Syracuse Nationals,NBA,1950,1963,1013.0,576.0,437.0,0.569,14.0,1.0,6126.0,3186.0,2940.0,0.52,55.0,3.0,True
+PHO,Phoenix Suns,Phoenix Suns,NBA,1969,2027,4707.0,2519.0,2188.0,0.535,34.0,0.0,4707.0,2519.0,2188.0,0.535,34.0,0.0,True
+POR,Portland Trail Blazers,Portland Trail Blazers,NBA,1971,2027,4545.0,2383.0,2162.0,0.524,38.0,1.0,4545.0,2383.0,2162.0,0.524,38.0,1.0,True
+SAC,Sacramento Kings,Sacramento Kings,NBA,1986,2027,3312.0,1406.0,1906.0,0.425,11.0,0.0,6187.0,2812.0,3375.0,0.455,30.0,1.0,True
+SAC,Sacramento Kings,Kansas City Kings,NBA,1976,1985,820.0,381.0,439.0,0.465,4.0,0.0,6187.0,2812.0,3375.0,0.455,30.0,1.0,True
+SAC,Sacramento Kings,Kansas City-Omaha Kings,NBA,1973,1975,246.0,113.0,133.0,0.459,1.0,0.0,6187.0,2812.0,3375.0,0.455,30.0,1.0,True
+SAC,Sacramento Kings,Cincinnati Royals,NBA,1958,1972,1189.0,555.0,634.0,0.467,7.0,0.0,6187.0,2812.0,3375.0,0.455,30.0,1.0,True
+SAC,Sacramento Kings,Rochester Royals,NBA/BAA,1949,1957,620.0,357.0,263.0,0.576,7.0,1.0,6187.0,2812.0,3375.0,0.455,30.0,1.0,True
+SAS,San Antonio Spurs,San Antonio Spurs,NBA,1977,2027,4051.0,2417.0,1634.0,0.597,40.0,5.0,4795.0,2795.0,2000.0,0.583,48.0,5.0,True
+SAS,San Antonio Spurs,San Antonio Spurs,ABA,1974,1976,252.0,146.0,106.0,0.579,3.0,0.0,4795.0,2795.0,2000.0,0.583,48.0,5.0,True
+SAS,San Antonio Spurs,Texas Chaparrals,ABA,1971,1971,84.0,30.0,54.0,0.357,1.0,0.0,4795.0,2795.0,2000.0,0.583,48.0,5.0,True
+SAS,San Antonio Spurs,Dallas Chaparrals,ABA,1968,1973,408.0,202.0,206.0,0.495,4.0,0.0,4795.0,2795.0,2000.0,0.583,48.0,5.0,True
+TOR,Toronto Raptors,Toronto Raptors,NBA,1996,2027,2492.0,1179.0,1313.0,0.473,14.0,1.0,2492.0,1179.0,1313.0,0.473,14.0,1.0,True
+UTA,Utah Jazz,Utah Jazz,NBA,1980,2027,3806.0,2058.0,1748.0,0.541,31.0,0.0,4216.0,2219.0,1997.0,0.526,31.0,0.0,True
+UTA,Utah Jazz,New Orleans Jazz,NBA,1975,1979,410.0,161.0,249.0,0.393,0.0,0.0,4216.0,2219.0,1997.0,0.526,31.0,0.0,True
+WAS,Washington Wizards,Washington Wizards,NBA,1998,2027,2330.0,936.0,1394.0,0.402,9.0,0.0,5271.0,2314.0,2957.0,0.439,30.0,1.0,True
+WAS,Washington Wizards,Washington Bullets,NBA,1975,1997,1886.0,887.0,999.0,0.47,13.0,1.0,5271.0,2314.0,2957.0,0.439,30.0,1.0,True
+WAS,Washington Wizards,Capital Bullets,NBA,1974,1974,82.0,47.0,35.0,0.573,1.0,0.0,5271.0,2314.0,2957.0,0.439,30.0,1.0,True
+WAS,Washington Wizards,Baltimore Bullets,NBA,1964,1973,813.0,401.0,412.0,0.493,7.0,0.0,5271.0,2314.0,2957.0,0.439,30.0,1.0,True
+WAS,Washington Wizards,Chicago Zephyrs,NBA,1963,1963,80.0,25.0,55.0,0.313,0.0,0.0,5271.0,2314.0,2957.0,0.439,30.0,1.0,True
+WAS,Washington Wizards,Chicago Packers,NBA,1962,1962,80.0,18.0,62.0,0.225,0.0,0.0,5271.0,2314.0,2957.0,0.439,30.0,1.0,True
+AND,Anderson Packers,Anderson Packers,NBA,1950,1950,64.0,37.0,27.0,0.578,1.0,0.0,64.0,37.0,27.0,0.578,1.0,0.0,False
+BLB,Baltimore Bullets,Baltimore Bullets,NBA/BAA,1948,1955,450.0,158.0,292.0,0.351,3.0,1.0,450.0,158.0,292.0,0.351,3.0,1.0,False
+CHS,Chicago Stags,Chicago Stags,NBA/BAA,1947,1950,237.0,145.0,92.0,0.612,4.0,0.0,237.0,145.0,92.0,0.612,4.0,0.0,False
+CLR,Cleveland Rebels,Cleveland Rebels,BAA,1947,1947,60.0,30.0,30.0,0.5,1.0,0.0,60.0,30.0,30.0,0.5,1.0,0.0,False
+DNN,Denver Nuggets,Denver Nuggets,NBA,1950,1950,62.0,11.0,51.0,0.177,0.0,0.0,62.0,11.0,51.0,0.177,0.0,0.0,False
+DTF,Detroit Falcons,Detroit Falcons,BAA,1947,1947,60.0,20.0,40.0,0.333,0.0,0.0,60.0,20.0,40.0,0.333,0.0,0.0,False
+INJ,Indianapolis Jets,Indianapolis Jets,BAA,1949,1949,60.0,18.0,42.0,0.3,0.0,0.0,60.0,18.0,42.0,0.3,0.0,0.0,False
+INO,Indianapolis Olympians,Indianapolis Olympians,NBA,1950,1953,269.0,132.0,137.0,0.491,4.0,0.0,269.0,132.0,137.0,0.491,4.0,0.0,False
+KEN,Kentucky Colonels,Kentucky Colonels,ABA,1968,1976,744.0,448.0,296.0,0.602,9.0,1.0,744.0,448.0,296.0,0.602,9.0,1.0,False
+MMS,Memphis Sounds,Memphis Sounds,ABA,1975,1975,84.0,27.0,57.0,0.321,1.0,0.0,660.0,275.0,385.0,0.417,4.0,0.0,False
+MMS,Memphis Sounds,Memphis Tams,ABA,1973,1974,168.0,45.0,123.0,0.268,0.0,0.0,660.0,275.0,385.0,0.417,4.0,0.0,False
+MMS,Memphis Sounds,Memphis Pros,ABA,1971,1972,168.0,67.0,101.0,0.399,1.0,0.0,660.0,275.0,385.0,0.417,4.0,0.0,False
+MMS,Memphis Sounds,New Orleans Buccaneers,ABA,1968,1970,240.0,136.0,104.0,0.567,2.0,0.0,660.0,275.0,385.0,0.417,4.0,0.0,False
+PTC,Pittsburgh Condors,Pittsburgh Condors,ABA,1971,1972,168.0,61.0,107.0,0.363,0.0,0.0,408.0,180.0,228.0,0.441,2.0,1.0,False
+PTC,Pittsburgh Condors,Minnesota Pipers,ABA,1969,1969,78.0,36.0,42.0,0.462,1.0,0.0,408.0,180.0,228.0,0.441,2.0,1.0,False
+PTC,Pittsburgh Condors,Pittsburgh Pipers,ABA,1968,1970,162.0,83.0,79.0,0.512,1.0,1.0,408.0,180.0,228.0,0.441,2.0,1.0,False
+PIT,Pittsburgh Ironmen,Pittsburgh Ironmen,BAA,1947,1947,60.0,15.0,45.0,0.25,0.0,0.0,60.0,15.0,45.0,0.25,0.0,0.0,False
+PRO,Providence Steamrollers,Providence Steamrollers,BAA,1947,1949,168.0,46.0,122.0,0.274,0.0,0.0,168.0,46.0,122.0,0.274,0.0,0.0,False
+SDS,San Diego Sails,San Diego Sails,ABA,1976,1976,11.0,3.0,8.0,0.273,0.0,0.0,263.0,101.0,162.0,0.384,2.0,0.0,False
+SDS,San Diego Sails,San Diego Conquistadors,ABA,1973,1975,252.0,98.0,154.0,0.389,2.0,0.0,263.0,101.0,162.0,0.384,2.0,0.0,False
+SHE,Sheboygan Red Skins,Sheboygan Red Skins,NBA,1950,1950,62.0,22.0,40.0,0.355,1.0,0.0,62.0,22.0,40.0,0.355,1.0,0.0,False
+SSL,Spirits of St. Louis,Spirits of St. Louis,ABA,1975,1976,168.0,67.0,101.0,0.399,1.0,0.0,744.0,334.0,410.0,0.449,5.0,0.0,False
+SSL,Spirits of St. Louis,Carolina Cougars,ABA,1970,1974,420.0,215.0,205.0,0.512,3.0,0.0,744.0,334.0,410.0,0.449,5.0,0.0,False
+SSL,Spirits of St. Louis,Houston Mavericks,ABA,1968,1969,156.0,52.0,104.0,0.333,1.0,0.0,744.0,334.0,410.0,0.449,5.0,0.0,False
+STB,St. Louis Bombers,St. Louis Bombers,NBA/BAA,1947,1950,237.0,122.0,115.0,0.515,3.0,0.0,237.0,122.0,115.0,0.515,3.0,0.0,False
+FLO,The Floridians,The Floridians,ABA,1971,1972,168.0,73.0,95.0,0.435,2.0,0.0,408.0,189.0,219.0,0.463,4.0,0.0,False
+FLO,The Floridians,Miami Floridians,ABA,1969,1970,162.0,66.0,96.0,0.407,1.0,0.0,408.0,189.0,219.0,0.463,4.0,0.0,False
+FLO,The Floridians,Minnesota Muskies,ABA,1968,1968,78.0,50.0,28.0,0.641,1.0,0.0,408.0,189.0,219.0,0.463,4.0,0.0,False
+TRH,Toronto Huskies,Toronto Huskies,BAA,1947,1947,60.0,22.0,38.0,0.367,0.0,0.0,60.0,22.0,38.0,0.367,0.0,0.0,False
+UTS,Utah Stars,Utah Stars,ABA,1971,1976,436.0,265.0,171.0,0.608,5.0,1.0,676.0,366.0,310.0,0.541,6.0,1.0,False
+UTS,Utah Stars,Los Angeles Stars,ABA,1969,1970,162.0,76.0,86.0,0.469,1.0,0.0,676.0,366.0,310.0,0.541,6.0,1.0,False
+UTS,Utah Stars,Anaheim Amigos,ABA,1968,1968,78.0,25.0,53.0,0.321,0.0,0.0,676.0,366.0,310.0,0.541,6.0,1.0,False
+VIR,Virginia Squires,Virginia Squires,ABA,1971,1976,503.0,200.0,303.0,0.398,4.0,0.0,743.0,326.0,417.0,0.439,6.0,1.0,False
+VIR,Virginia Squires,Washington Capitols,ABA,1970,1970,84.0,44.0,40.0,0.524,1.0,0.0,743.0,326.0,417.0,0.439,6.0,1.0,False
+VIR,Virginia Squires,Oakland Oaks,ABA,1968,1969,156.0,82.0,74.0,0.526,1.0,1.0,743.0,326.0,417.0,0.439,6.0,1.0,False
+WSC,Washington Capitols,Washington Capitols,NBA/BAA,1947,1951,271.0,157.0,114.0,0.579,4.0,0.0,271.0,157.0,114.0,0.579,4.0,0.0,False
+WAT,Waterloo Hawks,Waterloo Hawks,NBA,1950,1950,62.0,19.0,43.0,0.306,0.0,0.0,62.0,19.0,43.0,0.306,0.0,0.0,False

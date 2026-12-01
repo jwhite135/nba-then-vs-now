@@ -1,0 +1,8 @@
+# Runtime packages for the dashboard (tested locally with dash 4.5.0, plotly 7.1.0, pandas 2.3.3).
+# Upper bounds keep a future major release from changing the app on deploy.
+dash>=4.5,<5
+plotly>=7.1,<8
+pandas>=2.0,<3
+gunicorn>=23
+# Only needed to rerun src/01_scrape_franchises.py:
+# requests, beautifulsoup4

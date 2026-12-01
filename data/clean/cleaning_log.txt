@@ -1,0 +1,18 @@
+Franchise table: 104 rows from data/raw/franchises_scraped.csv
+Team_Summaries: 1938 rows, 81 seasons
+Split out 78 NBA 'League Average' rows into their own table
+Kept NBA only: removed 125 ABA/BAA rows
+Dropped empty row: 1955 Baltimore Bullets (no wins or losses recorded)
+Dropped in-progress season 2027 (median 6 games played): 30 rows
+Joined franchise IDs on team name and season window: 65 team names -> 39 franchises, 0 unmatched
+Merged per-100 stats: 1433 of 1692 team-seasons have them (tracking starts 1974)
+Check: three-point attempt rate from two sources differs by at most 0.0012
+Flagged shortened seasons (median under 80 games): [1999, 2012, 2020, 2021]
+Player_Totals: 33780 rows
+Kept NBA only: removed 2220 ABA/BAA rows
+Dropped seasons after 2026: 441 rows
+Traded players: 2805 combined rows found, removed 5800 single-team stint rows
+Player-seasons after de-duplication: 25319 (0 duplicates)
+Qualified players (500+ minutes): 18131 of 25319
+All-NBA selections (NBA, 1950-2025): 946
+Joined stars to player stats: 946 matched, 0 unmatched
