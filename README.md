@@ -18,7 +18,7 @@ Then open http://127.0.0.1:8050.
 - charts.py       one function per figure (Plotly), plus the shared "eras" chart theme
 - app.py          Dash layout (one scrolling page), page text and callbacks
 - assets/         style.css, scrollspy.js (side menu highlighting), court/ drawings, img/ photos
-- docs/           design_plan.md (visual design decisions), ai_use_log.md
+- docs/           design_plan.md (visual design decisions)
 - tests/          fixtures and smoke_test.py
 
 ## Design
