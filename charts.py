@@ -12,12 +12,11 @@ from plotly.subplots import make_subplots
 
 from prep import FIRST_SEASON, LAST_SEASON, RADAR_METRICS
 
-# ---------------------------------------------------------------- palette
 INK = "#16202E"
 MUTED = "#5B6575"
-GOLD = "#E2A010"      # the 1980s
-COBALT = "#1F4FD8"    # the 2020s
-BETWEEN = "#B9C0CB"   # the decades in between
+GOLD = "#E2A010"
+COBALT = "#1F4FD8"
+BETWEEN = "#B9C0CB"
 GRID = "#E6E9EE"
 WASH = "#EEF1F5"
 
@@ -30,7 +29,6 @@ SHORT_LINE = (1994.5, 1997.5)
 # From 2023-24 on, players generally need 65 games to be eligible for All-NBA.
 AWARD_GAMES_RULE = 2024
 
-# Gold to grey to cobalt, used for any value that is a season.
 ERA_SCALE = [[0.0, GOLD], [0.5, BETWEEN], [1.0, COBALT]]
 
 
@@ -63,7 +61,6 @@ def _season_markers(seasons, size=7, opacity=0.85, symbols=None):
     return marker
 
 
-# ---------------------------------------------------------------- shared theme
 pio.templates["eras"] = go.layout.Template(layout=dict(
     font=dict(family=BODY_FONT, size=13, color=INK),
     title=dict(font=dict(family=DISPLAY_FONT, size=22, color=INK), x=0, xanchor="left", y=0.97),
@@ -104,7 +101,6 @@ def _end_label(fig, x, y, text, color, yshift=0, **where):
                        font=dict(size=13, color=color, family=BODY_FONT), **where)
 
 
-# ---------------------------------------------------------------- claim 1: defense
 def fig_scoring(league, lo, hi, short):
     """League scoring per 100 possessions, each season colored by era. Open circles mark
     shortened seasons; the shaded band marks the shortened 3-point line."""
@@ -156,7 +152,6 @@ def fig_defense_vs_wins(rel, lo, hi):
     return _finish(fig, "Better defenses still win more games", 520)
 
 
-# ---------------------------------------------------------------- claim 2: threes
 def fig_threes(teams, spread, league, lo, hi, franchise_id):
     """One dot per team per season, colored by era (top), and the points a three and a two
     were worth league-wide (bottom), which explains why teams shoot more threes."""
@@ -224,7 +219,6 @@ def fig_threes(teams, spread, league, lo, hi, franchise_id):
     return _finish(fig, None, 720, legend=False)
 
 
-# ---------------------------------------------------------------- claim 3: stars
 def fig_availability(stars_top, lo, hi):
     """Share of team games played by All-NBA first and second team players."""
     data = stars_top[(stars_top["season"] >= lo) & (stars_top["season"] <= hi)].copy()
@@ -286,7 +280,6 @@ def fig_star_box(stars_top, lo, hi, metric):
     return _finish(fig, f"All-NBA players by decade: {label.lower()}", 460, legend=False)
 
 
-# ---------------------------------------------------------------- claim 4: skill
 def fig_skill(league, lo, hi, short):
     """Four league-wide skill measures in a 2 x 2 grid, each season colored by era."""
     data = league[(league["season"] >= lo) & (league["season"] <= hi)]
@@ -315,7 +308,6 @@ def fig_skill(league, lo, hi, short):
     return _finish(fig, None, 580, legend=False)
 
 
-# ---------------------------------------------------------------- claim 5: free throws
 def fig_scoring_mix(mix, lo, hi):
     """100% stacked area of where points come from. Free throws sit on the bottom in ink
     so the size of that band is easy to compare; the other shot types stay grey."""
@@ -372,12 +364,10 @@ def fig_foul_violin(drawing, lo, hi):
     return _finish(fig, "How often players get to the line, per shot", 470)
 
 
-# ---------------------------------------------------------------- explore
 def fig_radar(rows):
     """Player comparison: each axis is a percentile among that season's qualified players.
     Each player is colored by the era of the season picked."""
     categories = [m[0] for m in RADAR_METRICS]
-    # Players from the same era share a color, so each one also gets its own line style.
     dashes = ["solid", "dash", "dot", "dashdot", "longdash"]
     fig = go.Figure()
     for i, row in enumerate(rows.itertuples()):

@@ -1,8 +1,4 @@
-/*
- * Side menu highlighting. Marks the menu link for the section currently in the
- * middle of the screen. Dash renders the page after this script loads, so it
- * waits until the sections exist before it starts watching them.
- */
+/* Dash renders the page after this script loads, so it polls until the sections exist. */
 (function () {
   function start() {
     var links = Array.prototype.slice.call(document.querySelectorAll(".rail__link"));

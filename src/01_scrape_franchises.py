@@ -35,7 +35,6 @@ URL = "https://www.basketball-reference.com/teams/"
 HEADERS = {"User-Agent": "Mozilla/5.0 (university class project, single page request)"}
 OUTPUT = Path("data/raw/franchises_scraped.csv")
 
-# The site keeps one table for active franchises and one for defunct ones.
 TABLE_IDS = {"teams_active": True, "teams_defunct": False}
 
 

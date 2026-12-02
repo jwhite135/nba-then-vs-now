@@ -78,7 +78,6 @@ def attach_franchises(teams, franchises):
                  & (candidates["season"] <= candidates["last_season"]))
     candidates = candidates[in_window]
 
-    # Each team-season must match exactly one era.
     counts = candidates.groupby(["season", "abbreviation"]).size()
     assert (counts == 1).all(), f"team-seasons matching several eras: {counts[counts > 1]}"
     teams = teams.merge(candidates[["season", "abbreviation", "franchise_id"]],
@@ -88,7 +87,6 @@ def attach_franchises(teams, franchises):
         names = sorted(missing["team"].unique())
         raise SystemExit(f"{len(missing)} team-seasons have no franchise match. Names: {names}")
 
-    # Franchise-level columns (all-time totals) joined on the franchise ID.
     totals = franchises[["franchise_id", "franchise_name", "franchise_championships",
                          "franchise_playoff_appearances", "franchise_win_pct"]]
     totals = totals.drop_duplicates("franchise_id")
@@ -137,14 +135,12 @@ def clean_teams(summaries, per100, franchises):
     log(f"Merged per-100 stats: {teams['pts_per_100_poss'].notna().sum()} of {len(teams)} "
         f"team-seasons have them (tracking starts 1974)")
 
-    # Derived columns
     teams["win_pct"] = teams["w"] / teams["games"]
     teams["season_games"] = teams["season"].map(season_games)
     teams["short_season"] = (teams["season"] >= 1970) & (teams["season_games"] < 80)
     teams["short_three_line"] = teams["season"].isin(SHORT_LINE_SEASONS)
     teams["decade"] = (teams["season"] // 10) * 10
 
-    # Cross-check: the share of shots that are threes from two different sources.
     from_per100 = teams["x3pa_per_100_poss"] / teams["fga_per_100_poss"]
     gap = (from_per100 - teams["x3p_ar"]).abs().max()
     log(f"Check: three-point attempt rate from two sources differs by at most {gap:.4f}")
@@ -171,7 +167,6 @@ def clean_players(players, teams):
     players = players[players["lg"] == "NBA"].copy()
     log(f"Kept NBA only: removed {before - len(players)} ABA/BAA rows")
 
-    # Drop the in-progress season to match the team tables.
     last_team_season = teams["season"].max()
     before = len(players)
     players = players[players["season"] <= last_team_season].copy()
@@ -192,8 +187,7 @@ def clean_players(players, teams):
     assert dupes == 0, f"{dupes} duplicate player-seasons remain"
     log(f"Player-seasons after de-duplication: {len(players)} (0 duplicates)")
 
-    # Rate columns computed from totals. Early stats were not recorded, and those
-    # cells stay empty rather than being filled with an average.
+    # Early stats were not recorded; those cells stay empty rather than being imputed.
     shots = players["fga"] + 0.44 * players["fta"]
     players["ts_percent"] = players["pts"] / (2 * shots)
     players["mpg"] = players["mp"] / players["g"]

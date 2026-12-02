@@ -12,8 +12,8 @@ import pandas as pd
 CLEAN = Path(__file__).parent / "data" / "clean"
 
 FIRST_SEASON = 1980        # the 3-point line arrived in 1979-80
-LAST_SEASON = 2026         # the last completed season in the data
-LAST_STAR_SEASON = 2025    # the awards file stops here
+LAST_SEASON = 2026
+LAST_STAR_SEASON = 2025
 
 # Radar chart: label, column, and whether a LOWER value is better.
 RADAR_METRICS = [

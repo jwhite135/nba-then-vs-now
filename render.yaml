@@ -1,4 +1,3 @@
-# Render Blueprint: one free web service running the Dash app with gunicorn.
 # The Python version comes from .python-version.
 services:
   - type: web

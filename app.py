@@ -15,7 +15,6 @@ from dash.dash_table.Format import Format, Scheme
 import charts
 import prep
 
-# ---------------------------------------------------------------- data
 teams, league_raw, players, stars = prep.load()
 league = prep.league_table(league_raw, teams, players)
 SHORT = prep.short_seasons(teams)
@@ -36,7 +35,6 @@ FRANCHISE_URL = "https://www.basketball-reference.com/teams/"
 FONTS_URL = ("https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900"
              "&family=Libre+Franklin:wght@400;500;600;700&display=swap")
 
-# Decade buttons in the control bar: label, first season, last season.
 ERAS = [("1980s", 1980, 1989), ("1990s", 1990, 1999), ("2000s", 2000, 2009),
         ("2010s", 2010, 2019), ("2020s", 2020, prep.LAST_SEASON),
         ("All seasons", prep.FIRST_SEASON, prep.LAST_SEASON)]
@@ -57,7 +55,7 @@ PHOTOS = {
 PHOTO_CAPTIONS = {"bird": "Larry Bird, 1985", "curry": "Stephen Curry, 2017", "jordan": "Michael Jordan, 1988",
                   "jokic": "Nikola Jokić, 2020", "magic": "Magic Johnson, about 1987"}
 
-SECTIONS = [("summary", "The short version"), ("claim-1", "1  Defense"), ("claim-2", "2  Threes"),
+SECTIONS = [("summary", "Overview"), ("claim-1", "1  Defense"), ("claim-2", "2  Threes"),
             ("claim-3", "3  Stars"), ("claim-4", "4  Skill"), ("claim-5", "5  Free throws"),
             ("conclusion", "Conclusion"), ("explore", "Explore players"), ("next-steps", "Next steps"),
             ("sources", "Sources and credits")]
@@ -73,7 +71,6 @@ TABLE_STYLE = dict(
     style_header={"fontWeight": "600", "backgroundColor": "#FFFFFF", "borderBottom": "2px solid #16202E"},
 )
 
-# ---------------------------------------------------------------- small helpers
 ONE_DECIMAL = Format(precision=1, scheme=Scheme.fixed)
 WHOLE_NUMBER_COLUMNS = {"season", "age", "g", "games"}
 TEXT_COLUMNS = {"label", "player", "team", "star"}
@@ -145,7 +142,6 @@ def pct(value, digits=0):
     return f"{value * 100:.{digits}f}%"
 
 
-# ---------------------------------------------------------------- page sections
 def hero():
     return html.Header(className="hero", children=[
         photo("bird", "80", size="hero"),
@@ -197,7 +193,8 @@ def summary_section():
             "Ask fans who grew up on Bird, Magic and Jordan what is wrong with today's NBA and you tend to "
             "hear the same five things. Nobody defends, everyone shoots threes, stars are soft, players have "
             "less skill, and games are decided by flopping and free throws. I investigate each of these claims "
-            "using more than four decades of team and player data.", className="lead"),
+            "using more than four decades of team and player data. Most of these complaints fall apart when "
+            "checked against the numbers, but one of them, stars missing more games, holds up.", className="lead"),
         html.Details(className="fold", children=[
             html.Summary("Datasets"),
             html.P(["The main dataset is ", html.A("NBA Stats (1947 to present)", href=KAGGLE_URL, target="_blank"),
@@ -396,8 +393,7 @@ def conclusion_section():
     ]
     return html.Section(id="conclusion", className="section conclusion", children=[
         html.H2("Conclusion"),
-        html.P("Each verdict again, with the number that best supports it. Click a claim number to go back "
-               "to it.", className="lead"),
+        html.P("Click a claim number to go back to it.", className="lead"),
         html.Table(className="scoreboard", children=[
             html.Thead(html.Tr([html.Th("", scope="col"), html.Th("Claim", scope="col"),
                                 html.Th("Verdict", scope="col"), html.Th("1980s against the 2020s", scope="col")])),
@@ -418,9 +414,9 @@ def conclusion_section():
                        "so, All-NBA stars played a smaller share of their team's games in the 2020s than in any "
                        "earlier decade. The data does not show how much of that is rest and how much is injury."),
                 html.H3("Style is a separate question"),
-                html.P("Some fans would rather watch post-ups and mid-range jumpers than threes. Nothing on this "
-                       "page argues with that. The data can show whether players got better or worse, but not "
-                       "which style is more fun to watch."),
+                html.P("Some fans would rather watch post-ups and mid-range jumpers than threes. The data can show "
+                       "whether players got better or worse, but not which style is more fun to watch. The eye test "
+                       "reigns supreme.  If it's not fun for you to watch, then you won't enjoy it."),
             ]),
         ]),
     ])
@@ -465,26 +461,30 @@ def action_item(number, ask, reason):
 def next_steps_section():
     return html.Section(id="next-steps", className="section next-steps", children=[
         html.H2("Next steps"),
-        html.P("Five recommendations, most important first.", className="lead"),
+        html.P("These are for fans who think the modern NBA is worse. The first four are complaints worth "
+               "rethinking, and the last is one worth keeping.", className="lead"),
         html.Ol(className="actions", children=[
-            action_item(1, "Stop using \"nobody plays defense\" in marketing and broadcast copy.",
-                        "Team defenses differ as much as they did in the 1980s, and defense is more closely tied "
-                        "to winning now. The rise in scoring came from better shooting. Anyone who checks the "
-                        "numbers can show the line is wrong."),
-            action_item(2, "Answer the \"free throw contest\" complaint with the foul numbers.",
-                        "Fouls and free throw attempts per shot are down about a fifth since the 1980s, and "
-                        "All-NBA stars get to the line less often per shot too. Of the five claims, this one has "
-                        "the simplest numbers to show a fan."),
-            action_item(3, "Build the case for the modern game around shooting and ball security.",
-                        "True shooting, 3-point percentage and free throw percentage all rose, and turnovers "
-                        "fell. Better shooting also explains why teams take more threes and score more."),
-            action_item(4, "Take the star availability complaint seriously.",
-                        "It is the one complaint the data supports. Before answering fans, study how much of the "
-                        "drop comes from rest and how much from injuries."),
-            action_item(5, "Use player tracking data to study defensive effort.",
-                        "Box scores show that defense still decides games, but they say nothing about effort on "
-                        "a given play. Tracking data, such as contested shots and the quality of shots allowed, "
-                        "covers that for seasons since 2013-14."),
+            action_item(1, "Stop saying \"nobody plays defense\".",
+                        "Teams differ on defense as much as they did in the 1980s, and a good defense is more "
+                        "closely tied to winning today. Scoring went up because players shoot better and take "
+                        "more threes."),
+            action_item(2, "Rethink the idea that threes are lazy basketball.",
+                        f"In the 1980s a three was worth {LG['pps3'][1980]:.2f} points per attempt, less than a "
+                        f"two. Today it is worth about {LG['pps3'][2020]:.2f}, the same as a two, so teams shoot "
+                        "more of them. Preferring post-ups and mid-range jumpers is a fair taste in style, but it "
+                        "says nothing about whether the players are worse."),
+            action_item(3, "Compare players with their own league.",
+                        "League-wide true shooting, 3-point percentage and free throw percentage are all higher "
+                        "than in the 1980s, and turnovers are lower. Today's All-NBA stars are about as far ahead "
+                        "of their league as Bird and Magic were, and they score more per minute."),
+            action_item(4, "Check the numbers before calling games a free throw contest.",
+                        f"Teams got one free throw attempt for every {1 / FT['f_tr'][1980]:.1f} shots in the 1980s "
+                        f"and one for every {1 / FT['f_tr'][2020]:.1f} today. Fouls are down too, and All-NBA stars "
+                        "get to the line less often per shot than stars did then."),
+            action_item(5, "Keep the complaint about stars missing games.",
+                        f"All-NBA stars played {ST['games_pct'][1980]:.0%} of their team's games in the 1980s and "
+                        f"{ST['games_pct'][2020]:.0%} in the 2020s. This is the one complaint the data supports, "
+                        "though box scores cannot show how much of it is rest and how much is injury."),
         ]),
     ])
 
@@ -507,7 +507,6 @@ def sources_section():
     ])
 
 
-# ---------------------------------------------------------------- layout
 app = Dash(__name__, title="Is the modern NBA worse? Testing the claims", external_stylesheets=[FONTS_URL],
            meta_tags=[{"name": "viewport", "content": "width=device-width, initial-scale=1"},
                       {"name": "description", "content": "Five complaints about the modern NBA, tested "
@@ -530,7 +529,6 @@ app.layout = html.Div(className="site", children=[
 ])
 
 
-# ---------------------------------------------------------------- callbacks
 @app.callback(Output("season-range", "value"), Input({"type": "era-button", "index": ALL}, "n_clicks"),
               prevent_initial_call=True)
 def pick_era(clicks):
@@ -587,7 +585,7 @@ def update_free_throws(years):
 @app.callback(Output("radar-chart", "figure"), Output("radar-table", "data"), Output("radar-table", "columns"),
               Input("radar-picker", "value"))
 def update_radar(keys):
-    keys = (keys or [])[:5]  # the chart stays readable with five players or fewer
+    keys = (keys or [])[:5]
     rows = RADAR.set_index("key", drop=False).loc[keys]
     table = rows.assign(
         pts=rows["pts_per36"].round(1), ts=(rows["ts_percent"] * 100).round(1),
